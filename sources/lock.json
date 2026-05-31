@@ -1,0 +1,7 @@
+{
+  "registry/agents/product/business-analyst/agent.md": "2fad2439b32628b39154c664cda72eff36ed8473c2886984ca8c47abe9dc427b",
+  "registry/agents/product/product-manager/agent.md": "12af3cb9369afdaf8ec00509705d2e7eeb35254dfca255e068fc32e5b008ae8d",
+  "registry/agents/product/scrum-master/agent.md": "2ab5385f1bc62fb8cb41fa7b3129a352146af38114a2f10c82a18333bda9bc92",
+  "registry/agents/product/technical-writer/agent.md": "8564ee433fc6bfe211b7fa8b421a0d324a7861cef70320482f901769d8c9b3e2",
+  "registry/agents/product/ux-researcher/agent.md": "31f6b4225cb55591a7bbb3c0d6bccc00aaefcb9c41186f3101e3e89a9736b8d6"
+}

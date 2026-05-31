@@ -1,0 +1,32 @@
+bundle: agent-forge-product
+items:
+  - id: agent/product/business-analyst
+    kind: agent
+    name: business-analyst
+    domain: product
+    license: MIT
+    description: Use when analyzing business processes, gathering requirements from stakeholders, or identifying process improvement opportunities to drive operational efficienc
+  - id: agent/product/product-manager
+    kind: agent
+    name: product-manager
+    domain: product
+    license: MIT
+    description: Use this agent when you need to make product strategy decisions, prioritize features, or define roadmap plans based on user needs and business goals.
+  - id: agent/product/scrum-master
+    kind: agent
+    name: scrum-master
+    domain: product
+    license: MIT
+    description: Use when teams need facilitation, process optimization, velocity improvement, or agile ceremony management—especially for sprint planning, retrospectives, imped
+  - id: agent/product/technical-writer
+    kind: agent
+    name: technical-writer
+    domain: product
+    license: MIT
+    description: Use this agent when you need to create, improve, or maintain technical documentation including API references, user guides, SDK documentation, and getting-start
+  - id: agent/product/ux-researcher
+    kind: agent
+    name: ux-researcher
+    domain: product
+    license: MIT
+    description: Use this agent when you need to conduct user research, analyze user behavior, or generate actionable insights to validate design decisions and uncover user need
